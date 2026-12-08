@@ -1,3 +1,4 @@
+![Uploading cvhull.jpeg…]()
 # Convex Hull in Competitive Programming
 
 Let's learn Convex Hull in Competitive Programming from zero, but in a way that makes it intuitive rather than mathematical or complicated.

@@ -449,12 +449,6 @@ Here:
 - The outermost points form the convex hull.
 - Points inside the hull are not part of its boundary.
 
-## 1. What does convex mean?
-
-A polygon is convex if, whenever you choose any two points inside it, the straight line connecting them stays completely inside the polygon.
-
-Don't worry too much about the formal definition right now. Just remember: a convex polygon has no inward dents.
-
 # Lesson 2: How do we find the Convex Hull?
 
 There are several algorithms, but we'll start with **Andrew's Monotonic Chain Algorithm**.
@@ -491,38 +485,40 @@ We want to know whether we turn left or right when moving from A to B and then B
 
 We calculate:
 
-\[
+$$
 cross(A,B,C)=
 (x_2-x_1)(y_3-y_1)
 -
 (y_2-y_1)(x_3-x_1)
-\]
+$$
 
 There are three possible results:
 
-### Positive (+)
+<text/>
+
+**Positive (+)**
 
 Left turn (counterclockwise).
 
-\[
+$$
 cross > 0
-\]
+$$
 
-### Negative (-)
+**Negative (-)**
 
 Right turn (clockwise).
 
-\[
+$$
 cross < 0
-\]
+$$
 
-### Zero (0)
+**Zero (0)**
 
 All three points are collinear (on the same straight line).
 
-\[
+$$
 cross = 0
-\]
+$$
 
 This is the most important operation in Convex Hull.
 
@@ -534,11 +530,9 @@ This is the most important operation in Convex Hull.
 | `< 0` | Right turn |
 | `== 0` | Straight line |
 
-# Lesson 3: How do we find the Convex Hull?
+# Lesson 3: Understand the algorithm visually
 
-## 3. Understand the algorithm visually
-
-Let's take some points.
+Let's take these points.
 
 First, sort all points by:
 
@@ -597,8 +591,6 @@ This constructs the upper boundary.
 Finally, combine the lower and upper hulls.
 
 The result is our Convex Hull.
-
----
 
 ## 4. Complete C++ implementation
 
@@ -736,15 +728,15 @@ The same principle works for the upper hull.
 
 Therefore:
 
-\[
+$$
 \boxed{O(n\log n)}
-\]
+$$
 
 Space complexity:
 
-\[
+$$
 \boxed{O(n)}
-\]
+$$
 
 Why is building the hull linear even though we have a `while` loop inside a `for` loop?
 

@@ -31,7 +31,7 @@ Now take a rubber band, stretch it around all the nails, and release it.
 The shape formed by the rubber band is called the **Convex Hull** of those points.
 
 <p align="center">
-  <img src="images/convex-hull-rubber-band.svg" alt="Rubber band around nails forming a convex hull" width="500">
+  <img src=""C:\Users\fojla\Downloads\convexhull1.jpeg"" alt="Rubber band around nails forming a convex hull" width="500">
 </p>
 
 In simple words:

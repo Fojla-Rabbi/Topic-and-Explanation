@@ -30,6 +30,10 @@ Now take a rubber band, stretch it around all the nails, and release it.
 
 The shape formed by the rubber band is called the **Convex Hull** of those points.
 
+<p align="center">
+  <img src="images/convex-hull-rubber-band.svg" alt="Rubber band around nails forming a convex hull" width="500">
+</p>
+
 In simple words:
 
 > **Convex Hull = The smallest convex polygon that contains all given points.**
@@ -92,12 +96,9 @@ We want to know whether we turn left or right when moving from A to B and then B
 
 We calculate:
 
-$$
-cross(A,B,C)=
-(x_2-x_1)(y_3-y_1)
--
-(y_2-y_1)(x_3-x_1)
-$$
+```math
+cross(A,B,C) = (x_2-x_1)(y_3-y_1) - (y_2-y_1)(x_3-x_1)
+```
 
 There are three possible results:
 
@@ -137,7 +138,11 @@ Remember this:
 
 ### 3. Understand the algorithm visually
 
-Let's take a set of points.
+Let's take these points:
+
+<p align="center">
+  <img src="images/lower-upper-hull.svg" alt="Points with upper hull in red and lower hull in gray" width="500">
+</p>
 
 First, sort all points by:
 

@@ -1,3 +1,316 @@
+
+# Cross Product in 2D: Understanding Left Turn and Right Turn
+
+## 1. Position Vectors of Three Points
+
+Suppose we have three points A, B and C in the XY plane:
+
+- A = (x₁, y₁)
+- B = (x₂, y₂)
+- C = (x₃, y₃)
+
+Their position vectors, measured from the origin O, are:
+
+\[
+\vec{OA}=x_1\hat i+y_1\hat j
+\]
+
+\[
+\vec{OB}=x_2\hat i+y_2\hat j
+\]
+
+\[
+\vec{OC}=x_3\hat i+y_3\hat j
+\]
+
+Here:
+- \(\hat i\) represents the unit vector along the positive X-axis.
+- \(\hat j\) represents the unit vector along the positive Y-axis.
+- \(\hat k\) represents the unit vector along the positive Z-axis.
+
+## 2. Constructing the Displacement Vectors AB and AC
+
+To calculate the cross product, we need two vectors starting from the same point A.
+
+**Vector AB:**
+
+\[
+\vec{AB}=\vec{OB}-\vec{OA}
+\]
+
+\[
+=(x_2\hat i+y_2\hat j)-(x_1\hat i+y_1\hat j)
+\]
+
+Therefore,
+
+\[
+\boxed{\vec{AB}=(x_2-x_1)\hat i+(y_2-y_1)\hat j}
+\]
+
+Similarly, **Vector AC:**
+
+\[
+\vec{AC}=\vec{OC}-\vec{OA}
+\]
+
+\[
+=(x_3\hat i+y_3\hat j)-(x_1\hat i+y_1\hat j)
+\]
+
+Therefore,
+
+\[
+\boxed{\vec{AC}=(x_3-x_1)\hat i+(y_3-y_1)\hat j}
+\]
+
+Now we have two vectors originating from the same point A:
+
+- First vector: AB
+- Second vector: AC
+
+We will calculate:
+
+\[
+\boxed{\vec{AB}\times\vec{AC}}
+\]
+
+## 3. Calculating the Cross Product Using Determinants
+
+Although our points lie in a 2D plane, we can consider them as 3D vectors by adding a zero Z-component.
+
+Therefore:
+
+\[
+\vec{AB}=(x_2-x_1)\hat i+(y_2-y_1)\hat j+0\hat k
+\]
+
+\[
+\vec{AC}=(x_3-x_1)\hat i+(y_3-y_1)\hat j+0\hat k
+\]
+
+Using the determinant method:
+
+\[
+\vec{AB}\times\vec{AC}=
+\begin{vmatrix}
+\hat i & \hat j & \hat k\\
+x_2-x_1 & y_2-y_1 & 0\\
+x_3-x_1 & y_3-y_1 & 0
+\end{vmatrix}
+\]
+
+Expanding along the first row:
+
+\[
+=\hat i(0)-\hat j(0)
++\hat k[(x_2-x_1)(y_3-y_1)
+-(y_2-y_1)(x_3-x_1)]
+\]
+
+Therefore:
+
+\[
+\boxed{\vec{AB}\times\vec{AC}=(0,0,z)}
+\]
+
+Where:
+
+\[
+\boxed{
+z=(x_2-x_1)(y_3-y_1)
+-(y_2-y_1)(x_3-x_1)
+}
+\]
+
+**Important observation:**
+
+Since both vectors lie in the XY plane, their cross product is perpendicular to that plane. Therefore, only the Z-component remains.
+
+This means the numerical value calculated in 2D is actually the Z-component of the 3D cross product.
+
+## 4. What Does the Positive or Negative Value Actually Mean?
+
+This is the most important geometrical intuition.
+
+Imagine that our entire diagram (A, B and C) is drawn on a flat XY plane.
+
+The Z-axis is perpendicular to this plane.
+
+In the standard right-handed coordinate system:
+
+- Positive Z-axis points OUT of the XY plane, towards our eyes.
+- Negative Z-axis points INTO the XY plane, away from our eyes.
+
+Now consider the cross product:
+
+\[
+\vec{AB}\times\vec{AC}=(0,0,z)
+\]
+
+### Case 1: Positive Cross Product (z > 0)
+
+Suppose:
+
+\[
+\vec{AB}\times\vec{AC}=+9\hat k
+\]
+
+This means the resulting vector points along the positive Z-axis.
+
+In other words, it points OUT of the XY plane, towards us.
+
+**Why does this happen?**
+
+According to the right-hand rule:
+
+1. Point the fingers of your right hand along AB.
+2. Curl your fingers from AB towards AC.
+3. Your thumb indicates the direction of the cross product.
+
+If the rotation from AB towards AC is counterclockwise (anticlockwise), your thumb points towards you, i.e. along positive Z.
+
+Therefore:
+
+\[
+\boxed{z>0 \Rightarrow \text{Counterclockwise turn (Left turn)}}
+\]
+
+### Case 2: Negative Cross Product (z < 0)
+
+Suppose:
+
+\[
+\vec{AB}\times\vec{AC}=-9\hat k
+\]
+
+This means the resulting vector points along the negative Z-axis.
+
+In other words, it points INTO the XY plane, away from us.
+
+According to the right-hand rule, when we curl our fingers from AB towards AC in the clockwise direction, our thumb points away from us.
+
+Therefore:
+
+\[
+\boxed{z<0 \Rightarrow \text{Clockwise turn (Right turn)}}
+\]
+
+### Case 3: Zero Cross Product (z = 0)
+
+If:
+
+\[
+\vec{AB}\times\vec{AC}=0
+\]
+
+There is no Z-component of the resulting vector.
+
+This means the two vectors are parallel or antiparallel.
+
+Consequently, A, B and C lie on the same straight line (collinear).
+
+\[
+\boxed{z=0 \Rightarrow \text{Collinear points}}
+\]
+
+## 5. Why Is Positive Z Towards Us?
+
+This is not an arbitrary rule.
+
+It comes from the standard right-handed Cartesian coordinate system.
+
+The X-axis, Y-axis and Z-axis follow the right-hand coordinate convention.
+
+When the X-axis points right and the Y-axis points upwards, the positive Z-axis points out of the XY plane, towards the observer.
+
+Therefore:
+
+- Positive Z-component = Out of the plane.
+- Negative Z-component = Into the plane.
+
+**The important connection:**
+
+The cross product value calculated using the 2D formula is literally the Z-component of the 3D cross product.
+
+That is why a positive value means positive Z and a negative value means negative Z.
+
+## 6. Connection with the Right-Hand Rule
+
+The right-hand rule explains the direction of the cross product.
+
+For:
+
+\[
+\vec{AB}\times\vec{AC}
+\]
+
+We always consider the rotation from the FIRST vector (AB) towards the SECOND vector (AC).
+
+- Counterclockwise rotation → Thumb towards us → Positive Z.
+- Clockwise rotation → Thumb away from us → Negative Z.
+
+Also remember that changing the order reverses the direction:
+
+\[
+\boxed{\vec{AB}\times\vec{AC}
+=-(\vec{AC}\times\vec{AB})}
+\]
+
+The magnitude remains the same, but the direction changes.
+
+## 7. Another Important Meaning: Area
+
+The magnitude of the cross product represents the area of the parallelogram formed by the two vectors.
+
+\[
+|\vec{AB}\times\vec{AC}|
+=\text{Area of parallelogram}
+\]
+
+Therefore, the area of triangle ABC is:
+
+\[
+\boxed{
+\text{Triangle Area}=
+\frac{|z|}{2}
+}
+\]
+
+So the cross product provides two important pieces of information:
+
+1. **Magnitude:** Area of the parallelogram.
+2. **Sign:** Direction/orientation (clockwise or counterclockwise).
+
+## 8. Final Summary for Competitive Programming
+
+For three points:
+
+A = (x₁, y₁), B = (x₂, y₂), C = (x₃, y₃)
+
+The 2D cross product is:
+
+\[
+\boxed{
+cross(A,B,C)=
+(x_2-x_1)(y_3-y_1)
+-(y_2-y_1)(x_3-x_1)
+}
+\]
+
+| Cross product | Z direction | Geometrical meaning |
+|---|---|---|
+| Positive | Out of plane (+Z) | Counterclockwise / Left turn |
+| Negative | Into plane (−Z) | Clockwise / Right turn |
+| Zero | No Z component | Collinear |
+
+**The ultimate intuition:**
+
+When we calculate the 2D cross product, we are actually calculating the Z-component of a 3D cross product.
+
+Positive means the resulting vector points towards positive Z (towards us), while negative means it points towards negative Z (away from us).
+
+This is the mathematical reason behind the left-turn and right-turn test used in Computational Geometry and Convex Hull.
 # Convex Hull in Competitive Programming
 
 Let's learn Convex Hull in Competitive Programming from zero, but in a way that makes it intuitive rather than mathematical or complicated.

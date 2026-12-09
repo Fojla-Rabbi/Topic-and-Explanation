@@ -366,60 +366,7 @@ For now, remember these common applications:
 4. Finding the farthest pair of points (with rotating calipers).
 5. Convex Hull Trick (CHT) — a different but related CP technique used for optimizing DP transitions.
 
-> **Important:** Convex Hull Trick is **not** the same algorithm as geometric Convex Hull. We'll learn it separately later.
 
-### 7. What should you learn next?
-
-I recommend learning Convex Hull in this order:
-
-1. **Basic geometry**
-   - Points and vectors
-   - Cross product
-   - Orientation (left/right/collinear)
-2. **Convex Hull — Andrew's Monotonic Chain**
-   - Sorting points
-   - Lower hull
-   - Upper hull
-   - Handling collinear points
-3. **Applications**
-   - Polygon area (Shoelace formula)
-   - Perimeter
-   - Point inside/outside a convex polygon
-   - Rotating calipers
-4. **Advanced CP**
-   - Convex Hull Trick
-   - Li Chao Tree
-   - DP optimization using CHT
-
-### 8. Let's test your understanding
-
-Before moving to the next lesson, try these three questions.
-
-#### Quick understanding test
-
-**1. If `cross(A, B, C) > 0`, what does it mean?**
-
-- [ ] Right turn
-- [ ] Left turn
-- [ ] Collinear
-
-**2. In the lower hull, if cross product is `-5`, what should we do?**
-
-- [ ] Keep the last point
-- [ ] Remove the last point
-- [ ] Stop the algorithm
-
-**3. Why do we sort the points before applying Andrew's algorithm?**
-
-- [ ] To find the distance
-- [ ] To process points from left to right
-- [ ] To count the points
-
----
-
-> **My suggestion:** Don't jump into Convex Hull Trick yet. First become comfortable with cross product and Andrew's algorithm.
->
-> Once you understand these two things, the geometric Convex Hull will become much less intimidating. We can then solve some easy Codeforces problems together, gradually increasing the difficulty.
 
 
 

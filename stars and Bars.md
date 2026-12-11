@@ -174,3 +174,82 @@ Therefore:
 ```
 
 provided $n\geq\sum a_i$.
+
+
+
+# Combination with Repetition = Stars and Bars
+
+Suppose we want to select $k$ objects from $n$ distinct types, where repetition is allowed and order doesn't matter.
+
+Let:
+
+- $n$ = number of distinct types.
+- $k$ = total number of objects selected.
+
+Define:
+
+- $x_1$ = number of objects selected from type 1.
+- $x_2$ = number of objects selected from type 2.
+- $\vdots$
+- $x_n$ = number of objects selected from type $n$.
+
+Then:
+
+```math
+x_1+x_2+\cdots+x_n=k
+```
+
+Since repetition is allowed:
+
+```math
+x_i\geq 0
+```
+
+This is exactly a Stars and Bars problem.
+
+We have:
+
+- $k$ stars.
+- $n-1$ bars.
+
+Therefore, total positions:
+
+```math
+k+n-1
+```
+
+We choose $n-1$ positions for bars, or equivalently, choose $k$ positions for stars.
+
+Hence:
+
+```math
+\boxed{\binom{n+k-1}{n-1}}
+```
+
+Or, using your preferred representation:
+
+```math
+\boxed{\binom{n+k-1}{k}}
+```
+
+Both are equivalent, but the first directly represents choosing the separators.
+
+---
+
+## Final formula reference
+
+| Problem                     | Equation                                   | Answer                                         |
+|-----------------------------|--------------------------------------------|------------------------------------------------|
+| Combination with repetition | $x_1+\cdots+x_n=k,\ x_i\geq0$              | $\displaystyle\binom{n+k-1}{n-1}$              |
+| Positive integer solutions  | $x_1+\cdots+x_n=k,\ x_i\geq1$              | $\displaystyle\binom{k-1}{n-1}$                |
+| Minimum constraints         | $x_1+\cdots+x_n=k,\ x_i\geq a_i$           | $\displaystyle\binom{k-\sum a_i+n-1}{n-1}$     |
+
+One notation to consistently remember:
+
+```math
+\boxed{x_1+x_2+\cdots+x_n=k}
+```
+
+```math
+\boxed{\text{Answer}=\binom{n+k-1}{n-1}}
+```

@@ -295,6 +295,7 @@ $$\boxed{\binom{2n}{n}-\binom{2n}{n+1}=\frac{1}{n+1}\binom{2n}{n}}$$
 Hence, the Catalan number is
 
 $$\boxed{C_n=\frac{1}{n+1}\binom{2n}{n}}$$
+
 ---
 
 

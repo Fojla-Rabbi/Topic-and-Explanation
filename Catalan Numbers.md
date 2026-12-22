@@ -267,34 +267,34 @@ $$
 C_n=\binom{2n}{n}-\binom{2n}{n+1}
 $$
 
-Replace the second term using the identity:
 
-$$
-C_n=\binom{2n}{n}
--\binom{2n}{n}\frac{n}{n+1}
-$$
+Using the binomial coefficient formula,
 
-Take the common factor:
+$$= \frac{(2n)!}{n!\,n!} - \frac{(2n)!}{(n+1)!\,(n-1)!}$$
 
-$$
-C_n=\binom{2n}{n}
-\left(1-\frac{n}{n+1}\right)
-$$
+Breaking the factorials,
 
-Inside the bracket:
+$$= \frac{(2n)!}{n!\cdot n\,(n-1)!} - \frac{(2n)!}{(n+1)\,n!\cdot(n-1)!}$$
 
-$$
-1-\frac{n}{n+1}=\frac{1}{n+1}
-$$
+Taking common factors,
 
-Finally:
+$$= \frac{(2n)!}{n!\,(n-1)!}\left(\frac{1}{n}-\frac{1}{n+1}\right)$$
 
-$$
-\boxed{C_n=\frac{1}{n+1}\binom{2n}{n}}
-$$
+Simplifying,
 
-This is the Catalan number formula.
+$$= \frac{(2n)!}{n!\,(n-1)!}\times\frac{1}{n(n+1)}$$
 
+Since $n! = n\,(n-1)!$,
+
+$$= \frac{(2n)!}{n!\,n!}\times\frac{1}{n+1}$$
+
+Therefore,
+
+$$\boxed{\binom{2n}{n}-\binom{2n}{n+1}=\frac{1}{n+1}\binom{2n}{n}}$$
+
+Hence, the Catalan number is
+
+$$\boxed{C_n=\frac{1}{n+1}\binom{2n}{n}}$$
 ---
 
 

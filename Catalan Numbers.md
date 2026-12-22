@@ -259,59 +259,57 @@ That explains the invalid count.
 
 ---
 
-## Part 3: Now the Catalan Formula Becomes Easy
-
+### Part 3: Now the Catalan Formula Becomes Easy
+ 
 We have:
-
+ 
 $$
 C_n=\binom{2n}{n}-\binom{2n}{n+1}
 $$
-
-
+ 
 Using the binomial coefficient formula,
-
-$$= \frac{(2n)!}{n!\,n!} - \frac{(2n)!}{(n+1)!\,(n-1)!}$$
-
+ 
+$$= \frac{(2n)!}{n!n!} - \frac{(2n)!}{(n+1)!(n-1)!}$$
+ 
 Breaking the factorials,
-
-$$= \frac{(2n)!}{n!\cdot n\,(n-1)!} - \frac{(2n)!}{(n+1)\,n!\cdot(n-1)!}$$
-
+ 
+$$= \frac{(2n)!}{n!n(n-1)!} - \frac{(2n)!}{(n+1)n!(n-1)!}$$
+ 
 Taking common factors,
-
-$$= \frac{(2n)!}{n!\,(n-1)!}\left(\frac{1}{n}-\frac{1}{n+1}\right)$$
-
+ 
+$$= \frac{(2n)!}{n!(n-1)!}\left(\frac{1}{n}-\frac{1}{n+1}\right)$$
+ 
 Simplifying,
-
-$$= \frac{(2n)!}{n!\,(n-1)!}\times\frac{1}{n(n+1)}$$
-
-Since $n! = n\,(n-1)!$,
-
-$$= \frac{(2n)!}{n!\,n!}\times\frac{1}{n+1}$$
-
+ 
+$$= \frac{(2n)!}{n!(n-1)!}\times\frac{1}{n(n+1)}$$
+ 
+Since $n! = n(n-1)!$,
+ 
+$$= \frac{(2n)!}{n!n!}\times\frac{1}{n+1}$$
+ 
 Therefore,
-
+ 
 $$\boxed{\binom{2n}{n}-\binom{2n}{n+1}=\frac{1}{n+1}\binom{2n}{n}}$$
-
+ 
 Hence, the Catalan number is
-
+ 
 $$\boxed{C_n=\frac{1}{n+1}\binom{2n}{n}}$$
-
-
+ 
 Or equivalently:
-
+ 
 $$
 \boxed{C_n=\frac{(2n)!}{n!(n+1)!}}
 $$
-
+ 
 For $n=3$:
-
+ 
 $$
 C_3=\frac{1}{4}\binom{6}{3}
 =\frac{20}{4}=5
 $$
-
+ 
 That's where the formula comes from: total arrangements minus invalid arrangements.
-
+ 
 ---
 
 ## 3. Another Derivation: The Most Useful DP Recurrence

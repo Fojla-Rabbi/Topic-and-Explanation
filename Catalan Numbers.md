@@ -296,14 +296,6 @@ Hence, the Catalan number is
 
 $$\boxed{C_n=\frac{1}{n+1}\binom{2n}{n}}$$
 
----
-
-
-### The Catalan Formula
-
-$$
-\boxed{C_n=\frac{1}{n+1}\binom{2n}{n}}
-$$
 
 Or equivalently:
 

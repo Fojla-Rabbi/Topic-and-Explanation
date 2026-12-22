@@ -678,46 +678,5 @@ int main() {
 
 ---
 
-## 7. Let's Check Whether You've Understood the Concept
-
-I don't want you to just memorize the formula. Let's see whether you can derive it.
-
-Consider this problem:
-
-You have 4 pairs of parentheses. How many valid sequences can you construct?
-
-Instead of using the closed formula immediately, use the recurrence:
-
-$$
-C_4=C_0C_3+C_1C_2+C_2C_1+C_3C_0
-$$
-
-You already know:
-
-$$
-C_0=1,\quad C_1=1,\quad C_2=2,\quad C_3=5
-$$
-
-What is $C_4$?
-
----
-
-## 8. Your Catalan Learning Roadmap
-
-I'd recommend learning it in this order:
-
-1. **Balanced parentheses:** understand prefix balance and invalid sequences.
-2. **Catalan formula:** understand total arrangements minus invalid arrangements.
-3. **Catalan recurrence:** understand splitting into two independent structures.
-4. **BST counting:** derive the recurrence from the choice of root.
-5. **Polygon triangulation:** recognize the same recurrence in geometry.
-6. **Stack permutations:** connect Catalan numbers with push/pop operations.
-7. **Advanced problems:** use Catalan numbers in combinatorial DP and non-crossing structures.
-
-My recommendation: don't move to advanced applications until you can independently derive both the closed formula and the recurrence.
-
-The one sentence I want you to remember is:
-
-**Catalan numbers often count structures that can be decomposed into two independent smaller structures, with every possible split considered.**
 
 Once this idea becomes intuitive, Catalan problems become much easier to recognize.

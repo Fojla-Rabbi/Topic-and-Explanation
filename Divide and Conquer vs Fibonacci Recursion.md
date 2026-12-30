@@ -21,7 +21,8 @@ Everything below is just this formula applied to two different trees.
 | Work per level | **constant** | **doubles** |
 
 ---
-
+- [Problem](https://codeforces.com/contest/2301/problem/C)
+  
 ## 1. The Code
 
 Given an array and an integer $k$, this code goes bit by bit from the highest bit to the lowest, splitting the numbers into those with the current bit `1` and those with the bit `0`.

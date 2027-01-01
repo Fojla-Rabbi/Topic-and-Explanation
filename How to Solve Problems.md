@@ -48,7 +48,7 @@ With $\large n=2\times10^5$ that is around $\large 4\times10^{10}$ pairs, far to
 
 ---
 
-### Step 3: Here Comes the Magic
+### Step 2: Here Comes the Magic
 
 If you think only about the **raw count** of $\large 2$'s in the middle, you will be lost, because it looks like something you must recount for every pair.
 
@@ -76,7 +76,7 @@ $$
 
 ---
 
-### Step 4: Split the Sum in Two
+### Step 3: Split the Sum in Two
 
 Start from
 
@@ -100,7 +100,7 @@ $$
 
 ---
 
-### Step 5: The "Ending at $\large j$" Technique
+### Step 4: The "Ending at $\large j$" Technique
 
 Now this can also be solved very easily with the technique of **"ending at $\large j$"**: fix the right end $\large j$, and keep everything that depends only on the left side as a running total while you scan.
 
@@ -134,7 +134,7 @@ $$
 
 ---
 
-### Step 6: Division Under a Modulus
+### Step 5: Division Under a Modulus
 
 The answer is taken modulo $\large 998244353$, which is a **prime**. So "divide by $\large 2^{p}$" means "multiply by its modular inverse", and Fermat's Little Theorem gives it:
 
@@ -146,7 +146,7 @@ This is computed with fast exponentiation (`binpow`), so `mod_inverse(a)` is jus
 
 ---
 
-### Step 7: The Algorithm
+### Step 6: The Algorithm
 
 Scan $\large j$ from left to right, and keep four values:
 

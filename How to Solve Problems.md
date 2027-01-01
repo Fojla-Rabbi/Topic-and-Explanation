@@ -4,7 +4,7 @@ Solving a hard counting problem is less about knowing a trick and more about **w
 
 ---
 
-### The Problem: Codeforces 2069C
+### Problem 1
 
 [Problem link](https://codeforces.com/contest/2069/problem/C)
 

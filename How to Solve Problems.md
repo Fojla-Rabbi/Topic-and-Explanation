@@ -52,24 +52,6 @@ $$
 \Large \text{Answer}=\sum_{i=1}^{n}\ \sum_{j=i+1}^{n}\left(2^{p_j-p_i}-1\right)
 $$
 
-### A Small Example
-
-```text
-position :  1  2  3  4  5  6  7
-value    :  1  2  2  1  1  2  3
-pref2    :  0  1  2  2  2  3  3
-```
-
-There is only one $\large 3$ (position $\large 7$), and three $\large 1$'s (positions $\large 1$, $\large 4$, $\large 5$):
-
-| $\large i$ | $\large j$ | $\large x=p_j-p_i$ | $\large 2^x-1$ |
-|:---:|:---:|:---:|:---:|
-| 1 | 7 | $\large 3-0=3$ | 7 |
-| 4 | 7 | $\large 3-2=1$ | 1 |
-| 5 | 7 | $\large 3-2=1$ | 1 |
-| | | **Total** | **9** |
-
----
 
 ### Step 2: Why It Is Too Slow
 

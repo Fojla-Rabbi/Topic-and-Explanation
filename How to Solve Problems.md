@@ -312,4 +312,4 @@ int main() {
 
 Once the inner count depends only on $\large i$ and $\large j$, the double sum splits into a part that depends on $\large j$ and a part that depends on $\large i$. Then you can carry the $\large i$-part on the fly while you scan.
 
-This pattern (fix $\large i$ and $\large j$, express everything in terms of them, then separate the variables and accumulate one side as a running sum) appears again and again in counting problems.
+**This pattern (fix $\large i$ and $\large j$, express everything in terms of them, then separate the variables and accumulate one side as a running sum) appears again and again in counting problems.**

@@ -8,15 +8,8 @@ Solving a hard counting problem is less about knowing a trick and more about **w
 
 [Problem link](https://codeforces.com/contest/2069/problem/C)
 
-You are given an array of $\large n$ integers, where every element is $\large 1$, $\large 2$ or $\large 3$. Count the subsequences that look like this:
 
-- the **first** element is $\large 1$,
-- the **last** element is $\large 3$,
-- everything **in between** is $\large 2$, and there is **at least one** $\large 2$.
-
-Print the answer modulo $\large 998244353$, with $\large n$ up to $\large 2\times10^5$.
-
-It is a little tough for its rating, but a very nice problem. After thinking for a while you realize that you are counting sequences of this shape:
+It's a little bit tough compared to its rating but very nice one at the same time. However, after thinking for a while you will get that you need sequence like this
 
 ```text
 1  2  2  2  ...  2  3

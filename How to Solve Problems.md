@@ -40,18 +40,6 @@ $$
 \Large \text{Answer}=\sum_{i=1}^{n}\ \sum_{j=i+1}^{n}\left(2^{x}-1\right)\qquad\text{where }a_i=1,\ a_j=3
 $$
 
-Let `pref2` be the prefix count of $\large 2$'s, written $\large p_k$ for position $\large k$. Since $\large a_i$ and $\large a_j$ are not $\large 2$ themselves, the number of $\large 2$'s strictly between them is exactly
-
-$$
-\Large x=p_j-p_i
-$$
-
-So:
-
-$$
-\Large \text{Answer}=\sum_{i=1}^{n}\ \sum_{j=i+1}^{n}\left(2^{p_j-p_i}-1\right)
-$$
-
 ---
 
 Looping over every pair $\large (i,j)$ takes $\large O(n^2)$.
@@ -73,6 +61,18 @@ $$
 then the magic appears. You are now working with the **variables $\large i$ and $\large j$**, instead of a raw value.
 
 Because we are fixing $\large i$ and $\large j$, it is a wonderful way of thinking to write the $\large 2$-count itself as an expression of $\large i$ and $\large j$. Then we only need to work with those two variables.
+
+Let `pref2` be the prefix count of $\large 2$'s, written $\large p_k$ for position $\large k$. Since $\large a_i$ and $\large a_j$ are not $\large 2$ themselves, the number of $\large 2$'s strictly between them is exactly
+
+$$
+\Large x=p_j-p_i
+$$
+
+So:
+
+$$
+\Large \text{Answer}=\sum_{i=1}^{n}\ \sum_{j=i+1}^{n}\left(2^{p_j-p_i}-1\right)
+$$
 
 ---
 

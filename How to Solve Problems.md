@@ -54,8 +54,6 @@ $$
 
 ---
 
-### Step 2: Why It Is Too Slow
-
 Looping over every pair $\large (i,j)$ takes $\large O(n^2)$.
 
 With $\large n=2\times10^5$ that is around $\large 4\times10^{10}$ pairs, far too many. We need to get down to $\large O(n)$.

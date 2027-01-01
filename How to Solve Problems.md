@@ -52,6 +52,7 @@ $$
 \Large \text{Answer}=\sum_{i=1}^{n}\ \sum_{j=i+1}^{n}\left(2^{p_j-p_i}-1\right)
 $$
 
+---
 
 ### Step 2: Why It Is Too Slow
 
